@@ -1,9 +1,8 @@
+### hello hello hello!
 
-### Hello hello hello hello!
-
-- I am a student at [Purdue University](https://purdue.edu/) majoring in computer science and philosophy
-- I am interested in {insert random topics in CS}
-- I love (neo)vim and Linux
+- I study computer science and philosophy at [Purdue University](https://purdue.edu/).
+- I am interested in operating systems, security, CS education, and various other fields in CS.
+- I spend most of my time tinkering with my computers instead of doing actual work.
 
 Visit my [website](https://theopark.me/) to learn more about me!
 
