@@ -2,7 +2,7 @@
 
 - I study computer science and philosophy at [Purdue University](https://purdue.edu/).
 - I am interested in operating systems, security, CS education, and various other fields in CS.
-- I spend most of my time tinkering with my computers instead of doing actual work.
+- I spend most of my time tinkering with my computers (Nix btw) instead of doing actual work.
 
 Visit my [website](https://theopark.me/) to learn more about me!
 
